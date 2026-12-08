@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.0",
-  "release_notes": "Initial public release with 4K download and Premiere Pro auto-import.",
-  "download_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_v1.1.0_Setup.exe",
-  "zip_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_Update.zip",
+  "latest_version": "1.2.0",
+  "release_notes": "v1.2.0: Premiere Pro 2027 (CSXS 11-16) support, OTA Auto-Updater, and privacy-safe anonymous usage telemetry.",
+  "download_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_v1.2.0_Setup.exe",
+  "zip_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_v1.2.0.zxp",
   "force_update": false
 }
