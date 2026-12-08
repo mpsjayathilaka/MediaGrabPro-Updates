@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.2.0",
-  "release_notes": "v1.2.0: Premiere Pro 2027 (CSXS 11-16) support, OTA Auto-Updater, and privacy-safe anonymous usage telemetry.",
-  "download_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_v1.2.0_Setup.exe",
-  "zip_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_v1.2.0.zxp",
+  "latest_version": "1.3.0",
+  "release_notes": "v1.3.0: Silent In-App ZIP Self-Updater (zero browser downloads, zero Premiere Pro restarts).",
+  "patch_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_Patch.zip",
+  "download_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_Patch.zip",
   "force_update": false
 }
