@@ -1,6 +1,6 @@
 {
   "latest_version": "1.3.0",
-  "release_notes": "v1.3.0: Silent In-App ZIP Self-Updater (zero browser downloads, zero Premiere Pro restarts).",
+  "release_notes": "v1.3.0: Adobe Premiere & After Effects 26.0+ support and Silent In-App ZIP Self-Updater (zero browser downloads, zero Premiere restarts).",
   "patch_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_Patch.zip",
   "download_url": "https://github.com/mpsjayathilaka/MediaGrabPro-Updates/releases/latest/download/MediaGrabPro_Patch.zip",
   "force_update": false
